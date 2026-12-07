@@ -25,7 +25,19 @@ Tasarım. Fotoğraf. İnternet.
 - 🔒 Gizlilik odaklı, tarayıcı tabanlı araçlar geliştiriyorum
 - 📸 Fotoğraf tutkunu ve Lightroom preset tasarımcısıyım
 - 🌐 Minimalist ve işlevsel web projeleri üretiyorum
+- 🧩 Chrome, Brave, Edge ve Firefox için tarayıcı eklentileri geliştiriyorum
 - 💡 Yerel işleme ve veri gizliliğini ön planda tutuyorum
+
+---
+
+### Öne Çıkan Projeler
+
+- **[TL Çevirici](https://github.com/huseyinacikgoz/tl-cevirici)** · Sayfada seçtiğin döviz tutarını TCMB kuruyla anında TL'ye çeviren tarayıcı eklentisi
+- **[Güvende Kal](https://github.com/huseyinacikgoz/guvendekal.org)** · Mahremiyet ve güvenlik rehberi
+- **[Hayalet EXIF Viewer](https://hayalet.app/exif)** · Fotoğraftaki konum, cihaz ve zaman bilgisini tarayıcıda gösterir; hiçbir yere yüklemez
+- **[Exif Cleaner](https://github.com/huseyinacikgoz/exif-cleaner)** · Fotoğraflardaki EXIF ve GPS verisini yerel olarak temizler
+- **[Hesapp](https://github.com/huseyinacikgoz/hesapp)** · Minimalist hesap makinesi ve AES-256 şifreli not kasası
+- **[NotEt](https://github.com/huseyinacikgoz/notet)** · Sunucusuz, şifreli ve %100 yerel not uygulaması
 
 ---
 
@@ -39,6 +51,8 @@ Tasarım. Fotoğraf. İnternet.
   <img src="https://img.shields.io/badge/React-18181b?style=flat&logo=react&logoColor=f4f4f5" />
   <img src="https://img.shields.io/badge/Vite-18181b?style=flat&logo=vite&logoColor=f4f4f5" />
   <img src="https://img.shields.io/badge/Node.js-18181b?style=flat&logo=node.js&logoColor=f4f4f5" />
+  <img src="https://img.shields.io/badge/SCSS-18181b?style=flat&logo=sass&logoColor=f4f4f5" />
+  <img src="https://img.shields.io/badge/WebExtensions-18181b?style=flat&logo=googlechrome&logoColor=f4f4f5" />
   <img src="https://img.shields.io/badge/Git-18181b?style=flat&logo=git&logoColor=f4f4f5" />
   <img src="https://img.shields.io/badge/Lightroom-18181b?style=flat&logo=adobelightroom&logoColor=f4f4f5" />
 </p>
