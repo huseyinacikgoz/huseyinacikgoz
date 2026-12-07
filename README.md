@@ -33,11 +33,12 @@ Tasarım. Fotoğraf. İnternet.
 ### Öne Çıkan Projeler
 
 - **[TL Çevirici](https://github.com/huseyinacikgoz/tl-cevirici)** · Sayfada seçtiğin döviz tutarını TCMB kuruyla anında TL'ye çeviren tarayıcı eklentisi
-- **[Güvende Kal](https://github.com/huseyinacikgoz/guvendekal.org)** · Mahremiyet ve güvenlik rehberi
-- **[Hayalet EXIF Viewer](https://hayalet.app/exif)** · Fotoğraftaki konum, cihaz ve zaman bilgisini tarayıcıda gösterir; hiçbir yere yüklemez
+- **[Hayalet EXIF Viewer](https://github.com/huseyinacikgoz/hayalet-web-exif-viewer)** · Fotoğraftaki konum, cihaz ve zaman bilgisini tarayıcıda gösterir; hiçbir yere yüklemez
 - **[Exif Cleaner](https://github.com/huseyinacikgoz/exif-cleaner)** · Fotoğraflardaki EXIF ve GPS verisini yerel olarak temizler
 - **[Hesapp](https://github.com/huseyinacikgoz/hesapp)** · Minimalist hesap makinesi ve AES-256 şifreli not kasası
 - **[NotEt](https://github.com/huseyinacikgoz/notet)** · Sunucusuz, şifreli ve %100 yerel not uygulaması
+
+Katkıda bulunduğum: **[Güvende Kal](https://github.com/GuvendeKal/guvendekal.org)** · Mahremiyet ve güvenlik rehberi
 
 ---
 
@@ -45,7 +46,7 @@ Tasarım. Fotoğraf. İnternet.
 
 <p>
   <img src="https://img.shields.io/badge/HTML-18181b?style=flat&logo=html5&logoColor=f4f4f5" />
-  <img src="https://img.shields.io/badge/CSS-18181b?style=flat&logo=css3&logoColor=f4f4f5" />
+  <img src="https://img.shields.io/badge/CSS-18181b?style=flat&logo=css&logoColor=f4f4f5" />
   <img src="https://img.shields.io/badge/JavaScript-18181b?style=flat&logo=javascript&logoColor=f4f4f5" />
   <img src="https://img.shields.io/badge/TypeScript-18181b?style=flat&logo=typescript&logoColor=f4f4f5" />
   <img src="https://img.shields.io/badge/React-18181b?style=flat&logo=react&logoColor=f4f4f5" />
