@@ -10,9 +10,9 @@ Tasarım. Fotoğraf. İnternet.
 
 <br>
 
-<a href="https://huseyinacikgoz.com.tr"><img src="https://img.shields.io/badge/huseyinacikgoz.com.tr-18181b?style=flat-square" alt="Website" /></a>
+<a href="https://huseyinacikgoz.com.tr"><img src="assets/badges/huseyinacikgoz-com-tr.svg" alt="Website" /></a>
 &nbsp;·&nbsp;
-<a href="mailto:mail@huseyinacikgoz.com.tr"><img src="https://img.shields.io/badge/mail@huseyinacikgoz.com.tr-18181b?style=flat-square" alt="Email" /></a>
+<a href="mailto:mail@huseyinacikgoz.com.tr"><img src="assets/badges/mail-huseyinacikgoz-com-tr.svg" alt="Email" /></a>
 
 <br>
 
@@ -38,24 +38,22 @@ Tasarım. Fotoğraf. İnternet.
 - **[Hesapp](https://github.com/huseyinacikgoz/hesapp)** · Minimalist hesap makinesi ve AES-256 şifreli not kasası
 - **[NotEt](https://github.com/huseyinacikgoz/notet)** · Sunucusuz, şifreli ve %100 yerel not uygulaması
 
-Katkıda bulunduğum: **[Güvende Kal](https://github.com/GuvendeKal/guvendekal.org)** · Mahremiyet ve güvenlik rehberi
-
 ---
 
 ### Teknolojiler
 
 <p>
-  <img src="https://img.shields.io/badge/HTML-18181b?style=flat&logo=html5&logoColor=f4f4f5" />
-  <img src="https://img.shields.io/badge/CSS-18181b?style=flat&logo=css&logoColor=f4f4f5" />
-  <img src="https://img.shields.io/badge/JavaScript-18181b?style=flat&logo=javascript&logoColor=f4f4f5" />
-  <img src="https://img.shields.io/badge/TypeScript-18181b?style=flat&logo=typescript&logoColor=f4f4f5" />
-  <img src="https://img.shields.io/badge/React-18181b?style=flat&logo=react&logoColor=f4f4f5" />
-  <img src="https://img.shields.io/badge/Vite-18181b?style=flat&logo=vite&logoColor=f4f4f5" />
-  <img src="https://img.shields.io/badge/Node.js-18181b?style=flat&logo=node.js&logoColor=f4f4f5" />
-  <img src="https://img.shields.io/badge/SCSS-18181b?style=flat&logo=sass&logoColor=f4f4f5" />
-  <img src="https://img.shields.io/badge/WebExtensions-18181b?style=flat&logo=googlechrome&logoColor=f4f4f5" />
-  <img src="https://img.shields.io/badge/Git-18181b?style=flat&logo=git&logoColor=f4f4f5" />
-  <img src="https://img.shields.io/badge/Lightroom-18181b?style=flat&logo=adobelightroom&logoColor=f4f4f5" />
+  <img src="assets/badges/html.svg" />
+  <img src="assets/badges/css.svg" />
+  <img src="assets/badges/javascript.svg" />
+  <img src="assets/badges/typescript.svg" />
+  <img src="assets/badges/react.svg" />
+  <img src="assets/badges/vite.svg" />
+  <img src="assets/badges/node-js.svg" />
+  <img src="assets/badges/scss.svg" />
+  <img src="assets/badges/webextensions.svg" />
+  <img src="assets/badges/git.svg" />
+  <img src="assets/badges/lightroom.svg" />
 </p>
 
 ---
@@ -92,16 +90,10 @@ Katkıda bulunduğum: **[Güvende Kal](https://github.com/GuvendeKal/guvendekal.
 ### Bana Ulaşın
 
 <p>
-  <a href="mailto:mail@huseyinacikgoz.com.tr">
-    <img src="https://img.shields.io/badge/E--posta-18181b?style=flat&logo=gmail&logoColor=f4f4f5" />
-  </a>
-  <a href="https://www.linkedin.com/in/huseyinacikgoz/">
-    <img src="https://img.shields.io/badge/LinkedIn-18181b?style=flat&logo=linkedin&logoColor=f4f4f5" />
-  </a>
-  <a href="https://x.com/huseyinacikgoz_">
-    <img src="https://img.shields.io/badge/X-18181b?style=flat&logo=x&logoColor=f4f4f5" />
-  </a>
   <a href="https://huseyinacikgoz.com.tr">
-    <img src="https://img.shields.io/badge/Website-18181b?style=flat&logo=googlechrome&logoColor=f4f4f5" />
+    <img src="assets/badges/website.svg" />
+  </a>
+  <a href="mailto:mail@huseyinacikgoz.com.tr">
+    <img src="assets/badges/e-posta.svg" />
   </a>
 </p>
