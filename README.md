@@ -1,36 +1,30 @@
 <div align="center">
 
-<img src="https://huseyinacikgoz.com.tr/logo.png" alt="Hüseyin Açıkgöz" width="80" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/site/header-dark.svg" /><img src="assets/site/header-light.svg" alt="Hüseyin Açıkgöz - Tasarım. Fotoğraf. İnternet." width="900" /></picture>
 
-<br><br>
-
-**Hüseyin Açıkgöz**
-
-Tasarım. Fotoğraf. İnternet.
-
-<br>
-
-<a href="https://huseyinacikgoz.com.tr"><img src="assets/badges/huseyinacikgoz-com-tr.svg" alt="Website" /></a>
-&nbsp;·&nbsp;
-<a href="mailto:mail@huseyinacikgoz.com.tr"><img src="assets/badges/mail-huseyinacikgoz-com-tr.svg" alt="Email" /></a>
-
-<br>
-
-<img src="https://komarev.com/ghpvc/?username=huseyinacikgoz&label=Profil+Görüntülenme&color=18181b&style=flat" alt="Profile views" />
+<a href="mailto:mail@huseyinacikgoz.com.tr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/site/btn-iletisim-dark.svg" /><img src="assets/site/btn-iletisim-light.svg" alt="İletişime Geç" /></picture></a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/huseyinacikgoz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/site/github-dark.svg" /><img src="assets/site/github-light.svg" alt="GitHub" /></picture></a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://www.instagram.com/huseyinacikgoz_/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/site/instagram-dark.svg" /><img src="assets/site/instagram-light.svg" alt="Instagram" /></picture></a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://huseyinacikgoz.com.tr/projeler/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/site/projeler-dark.svg" /><img src="assets/site/projeler-light.svg" alt="Projeler" /></picture></a>
 
 </div>
 
 <br>
 
-- 🔒 Gizlilik odaklı, tarayıcı tabanlı araçlar geliştiriyorum
-- 📸 Fotoğraf tutkunu ve Lightroom preset tasarımcısıyım
-- 🌐 Minimalist ve işlevsel web projeleri üretiyorum
-- 🧩 Chrome, Brave, Edge ve Firefox için tarayıcı eklentileri geliştiriyorum
-- 💡 Yerel işleme ve veri gizliliğini ön planda tutuyorum
+<div align="center">
 
----
+Mobil uygulamalar, web araçları ve tarayıcı eklentileri yapıyorum. Fotoğraf çekiyor, Lightroom preset'leri hazırlıyorum.<br>
+Araçlarımın çoğu gizlilik odaklı: veri cihazında kalır, hiçbir yere yüklenmez.<br>
+Uygulamalarım ve diğer işlerim [projeler sayfasında](https://huseyinacikgoz.com.tr/projeler/).
 
-### Öne Çıkan Projeler
+</div>
+
+<br>
+
+<h3 align="center">Açık Kaynak</h3>
 
 - **[TL Çevirici](https://github.com/huseyinacikgoz/tl-cevirici)** · Sayfada seçtiğin döviz tutarını TCMB kuruyla anında TL'ye çeviren tarayıcı eklentisi
 - **[Hayalet EXIF Viewer](https://github.com/huseyinacikgoz/hayalet-web-exif-viewer)** · Fotoğraftaki konum, cihaz ve zaman bilgisini tarayıcıda gösterir; hiçbir yere yüklemez
@@ -38,9 +32,11 @@ Tasarım. Fotoğraf. İnternet.
 - **[Hesapp](https://github.com/huseyinacikgoz/hesapp)** · Minimalist hesap makinesi ve AES-256 şifreli not kasası
 - **[NotEt](https://github.com/huseyinacikgoz/notet)** · Sunucusuz, şifreli ve %100 yerel not uygulaması
 
----
+<br>
 
-### Teknolojiler
+<h3 align="center">Teknolojiler</h3>
+
+<div align="center">
 
 <p>
   <img src="assets/badges/html.svg" />
@@ -56,9 +52,11 @@ Tasarım. Fotoğraf. İnternet.
   <img src="assets/badges/lightroom.svg" />
 </p>
 
----
+</div>
 
-### GitHub İstatistiklerim
+<br>
+
+<h3 align="center">GitHub</h3>
 
 <div align="center">
   <picture>
@@ -83,17 +81,3 @@ Tasarım. Fotoğraf. İnternet.
     <img src="https://streak-stats.demolab.com?user=huseyinacikgoz&hide_border=true&background=00000000&ring=f4f4f5&fire=f4f4f5&currStreakLabel=f4f4f5&sideLabels=f4f4f5&currStreakNum=a1a1aa&sideNums=a1a1aa&dates=52525b&locale=tr" alt="GitHub Streak" />
   </picture>
 </div>
-
-
----
-
-### Bana Ulaşın
-
-<p>
-  <a href="https://huseyinacikgoz.com.tr">
-    <img src="assets/badges/website.svg" />
-  </a>
-  <a href="mailto:mail@huseyinacikgoz.com.tr">
-    <img src="assets/badges/e-posta.svg" />
-  </a>
-</p>
