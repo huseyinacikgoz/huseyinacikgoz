@@ -4,10 +4,6 @@
 
 <a href="mailto:mail@huseyinacikgoz.com.tr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/site/btn-iletisim-dark.svg" /><img src="assets/site/btn-iletisim-light.svg" alt="İletişime Geç" /></picture></a>
 &nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://github.com/huseyinacikgoz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/site/github-dark.svg" /><img src="assets/site/github-light.svg" alt="GitHub" /></picture></a>
-&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://www.instagram.com/huseyinacikgoz_/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/site/instagram-dark.svg" /><img src="assets/site/instagram-light.svg" alt="Instagram" /></picture></a>
-&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://huseyinacikgoz.com.tr/projeler/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/site/projeler-dark.svg" /><img src="assets/site/projeler-light.svg" alt="Projeler" /></picture></a>
 
 </div>
